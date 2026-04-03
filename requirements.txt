@@ -1,0 +1,2 @@
+# No mandatory third-party dependencies for the baseline demo.
+# Optional LLM clients can be installed later based on the provider you choose.

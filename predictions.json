@@ -1,0 +1,2404 @@
+[
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "南都电源分布式储能投资超5亿 2017年储能投运规模踞全球第二",
+    "keywords": "镇江新区,上年同期,储能,南都电源,储能电站",
+    "predicted_label": "news_finance",
+    "reason": "核心是企业储能投资与商业规模"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "科目二是不是要比科目三难？这个问题应该让挂科的学员来回答",
+    "keywords": "说科目,挂科,驾驶证,科目",
+    "predicted_label": "news_edu",
+    "reason": "涉及驾考科目与学员学习考核"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "没钱为什么不从取款机里取？",
+    "keywords": "英国,取款机",
+    "predicted_label": "news_world",
+    "reason": "涉及英国取款机的国际社会现象"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "淘宝分销店铺，零基础运营，兼职全职小成本创业",
+    "keywords": "选择做,分销,做店铺,店铺,淘宝店铺",
+    "predicted_label": "news_finance",
+    "reason": "核心是电商创业与商业运营"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "俄罗斯境内竟有一座“中国城”，唐朝建筑风格，普京亲自前往参观",
+    "keywords": "俄罗斯,布拉戈维申斯克,中国城,宁国公主,符拉迪沃斯托克",
+    "predicted_label": "news_world",
+    "reason": "核心是中俄国际关系与海外文化地标"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "明星出道前后的样子差距有多大？",
+    "keywords": "",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星形象变化，属娱乐话题"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "什么狗最护主人，会拿命保护主人？",
+    "keywords": "藏獒,沙皮犬,雪纳瑞,松狮犬,秋田犬",
+    "predicted_label": "news_story",
+    "reason": "标题聚焦宠物行为故事性描述"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "专家：解决经济运行三大失衡 让房地产回归住宅本性",
+    "keywords": "提高全要素生产率,三大失衡,迈向高质量发展阶段,实体经济,高速增长阶段",
+    "predicted_label": "news_finance",
+    "reason": "核心是经济运行与房地产政策"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "《唤醒事件簿》这是一个推理破案的跨国旅游真人秀",
+    "keywords": "张韶涵,歌手,真人秀,唤醒事件簿,淋雨一直走",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是真人秀节目与明星参与"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "亚的斯亚贝巴的网红咖啡店",
+    "keywords": "亚的斯亚贝巴,埃塞俄比亚,咖啡店",
+    "predicted_label": "news_travel",
+    "reason": "网红咖啡店属旅游体验与文旅消费"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "有没有那种特别虐或特别甜的小说？",
+    "keywords": "汀南丝雨,爱格,杉杉来吃,恋刻,同人文,月光漫过珍珠夏,张芸欣,顾漫,骄阳似我,微微一笑很倾城,何以笙萧默,哑舍,花火",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是小说作品及作者，属文娱内容"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "小说推荐：男主患有孤独症自闭症的文，疯子三三的《余温》镇楼",
+    "keywords": "孤独症,重生爱上安子迁,自闭,都市情缘,奚望,天下第一萌夫,偏执狂,余温",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是小说推荐与人物设定"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "贾静雯家温馨佟丽娅家高冷，马苏家高雅，而她家就是个养猫场吧！",
+    "keywords": "流浪猫,贾静雯,刘亦菲,佟丽娅,章泽天",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星家庭生活与娱乐八卦"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "伊藤美诚在女团决赛中战胜刘诗雯，那么中国女乒能找到战胜她的办法吗？",
+    "keywords": "",
+    "predicted_label": "news_sports",
+    "reason": "核心是乒乓球赛事与运动员对决"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "戈贝尔：卡佩拉每个赛季都在进步",
+    "keywords": "戈贝尔,NBA,卡佩拉,季后赛,爵士",
+    "predicted_label": "news_sports",
+    "reason": "核心是NBA球员表现与赛事"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "印度厕所为什么不分男女？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "聚焦印度社会现象，属国际视角话题"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "《在水那方》之“白标识”全被炸飞了",
+    "keywords": "在水那方,李山龙,海军航空兵,蚂蚱,在海边,航空母舰",
+    "predicted_label": "news_military",
+    "reason": "涉及海军航空兵、航母等军事要素"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "《复仇者联盟3》内地票房已破6亿",
+    "keywords": "复仇者联盟3:无限战争,内地票房,复仇者联盟3 :无限战争,复仇者联盟3",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是电影票房与影视作品"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "王羲之与好友吟诗作赋，开怀畅饮，不怕醉于兰亭？",
+    "keywords": "大将军,白居易,会稽山,兰亭集序,兰亭,流觞曲水",
+    "predicted_label": "news_culture",
+    "reason": "核心是兰亭雅集与书法文化"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "杨幂录制跑男和Baby形影不离，网友：baby如同一个精致的洋娃娃",
+    "keywords": "Baby形影不离,洋娃娃,跑男,洋娃娃杨幂录制跑男,杨幂",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星参与综艺及公众形象"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "光有激励机制是不够的，老板你还要懂得“讨好”员工",
+    "keywords": "赫克曼,管理者,领导者,仆人式,仆人式领导者,Alive at Work",
+    "predicted_label": "news_finance",
+    "reason": "聚焦企业管理与组织行为，属商业管理范畴"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "5月11号MSI上，如何看待夺冠热门KZ对阵RNG的四TP？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "MSI、KZ、RNG均为英雄联盟电竞赛事战队"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "去汽修厂学汽修好还是去汽修学校学汽修好？",
+    "keywords": "",
+    "predicted_label": "news_edu",
+    "reason": "核心是教育路径选择与职业培训"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "连州丰阳古村诉说千年故事",
+    "keywords": "丰阳古村,连州丰阳古村,古村落,吴氏始祖,丰阳",
+    "predicted_label": "news_culture",
+    "reason": "核心是古村落与历史人文"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "创造101：婊里婊气的女孩，会赢",
+    "keywords": "女团,偶像练习生,女孩子,小婊砸,强东玥,老姑婆,创造101",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是偶像选秀综艺及选手话题"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "皇马遭遇劲敌！曼市双雄截胡2.6亿内马尔 曼联报价：博格巴+1亿！",
+    "keywords": "曼城,皇马,内马尔,曼联,足球先生,巴黎",
+    "predicted_label": "news_sports",
+    "reason": "核心是足球俱乐部转会与球员交易"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "原来这就是你们天天看到的鲲，一部巨制科幻电影的短片",
+    "keywords": "七大罪,王者荣耀里,搏击俱乐部,罗宾森,X战警,庄子·逍遥游,利维坦,尼尔·布洛姆坎普,超光速,第九区,山海经异兽",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是科幻电影短片及IP关联"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "天啊！厕所用水居然秒变茶饮品？",
+    "keywords": "社交网站,厕所,水污染,恒河水,印度",
+    "predicted_label": "news_world",
+    "reason": "涉及印度恒河水污染的国际话题"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "《亮剑》为什么能成为抗战剧中的经典？",
+    "keywords": "",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是电视剧作品及影视评价"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "如果家里的老人得了绝症，如何看待生命的质量和死的尊严这个问题？",
+    "keywords": "",
+    "predicted_label": "news_story",
+    "reason": "核心是生命质量与尊严的叙事探讨"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "模拟火车世界DLC:1862年英国西萨默塞特铁路即将发布",
+    "keywords": "DLC,布里斯托尔,威利顿,英国,模拟火车",
+    "predicted_label": "news_game",
+    "reason": "DLC和模拟火车属游戏内容"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "因退出《伊朗核协议》而犯了众怒的美国会被世界孤立吗？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "核心是国际协议与全球外交关系"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "一万元一年定期存款是多少利息？关于买房有哪些建议？",
+    "keywords": "二手房,整存整取,零存整取,年定期存款,月光族",
+    "predicted_label": "news_house",
+    "reason": "标题核心聚焦买房建议"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "为什么不赶快把仪征撤市设区呢？",
+    "keywords": "世外桃源,古镇,扬州市,仪征,四川",
+    "predicted_label": "news_house",
+    "reason": "撤市设区属行政区划调整，关联楼市与城市规划"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "别被主力骗了！互联网 +金融业务，它即将迎来再度大高涨（附股）",
+    "keywords": "消费金融,二三四五星球联盟计划,金融业务,移动端,韩猛,2345星球联盟",
+    "predicted_label": "news_finance",
+    "reason": "核心是金融业务与投资交易"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "打通网络的“最后一公里”",
+    "keywords": "丽水,光纤宽带,行政村,中国电信,泥石流",
+    "predicted_label": "news_tech",
+    "reason": "核心是光纤宽带网络建设"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "官方：阿维拉多下个赛季将继续执教阿拉维斯",
+    "keywords": "巴斯克球队,巴斯克,阿维拉,阿斯图里亚斯,阿拉维斯",
+    "predicted_label": "news_sports",
+    "reason": "核心是足球教练执教动态"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "希拉里去新西兰鼓吹“中国渗透” 外交部：搬弄是非",
+    "keywords": "外交部,希拉里,中国外交部,AFP,新西兰",
+    "predicted_label": "news_world",
+    "reason": "核心是国际外交与海外言论"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "震中杯结束LGD3-1Liquid夺得Major赛事冠军Luquid虽败已得Ti直邀",
+    "keywords": "震中杯,Major,AME,LGD,Liquid",
+    "predicted_label": "news_game",
+    "reason": "震中杯为Dota2电竞赛事"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "沉浸式娱乐公司万娱引力获合娱资本数千万元A轮融资",
+    "keywords": "沉浸式娱乐,触电•鬼吹灯,仙剑奇侠传五,沉浸式,沉浸,万娱引力,寻龙诀",
+    "predicted_label": "news_finance",
+    "reason": "核心是公司融资事件，属商业经济范畴"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "全球经历去煤时代！日本却要大建36座煤电厂",
+    "keywords": "煤炭,能源,Commodity,福岛核事故,Thomson,煤炭市场",
+    "predicted_label": "news_world",
+    "reason": "全球与日本能源政策对比属国际议题"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "分析下现在淘宝代运营的坑",
+    "keywords": "选择代运营,阿里巴巴,代运营,代运营公司,新店铺",
+    "predicted_label": "news_finance",
+    "reason": "核心是电商代运营商业服务"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "搞笑王者荣耀：妲己为了坑我闪现都用上了，可怜的哪吒飞一半坠机",
+    "keywords": "坠机,哪吒",
+    "predicted_label": "news_game",
+    "reason": "标题涉及王者荣耀英雄与游戏行为"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "厉害了！他的小米价格远高于同类产品，马云都点赞，怎么做到的？",
+    "keywords": "网上开店创业手册,淘宝网,王志强,自然农法,临县,王小帮",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是农产品销售与农村创业"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "《刘老根》一段雷劈刘一，唱的入神，听的落泪！",
+    "keywords": "刘老根",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是电视剧《刘老根》及表演片段"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "2018年深松机依然“受宠” 用户：给的钱多啊！",
+    "keywords": "约翰迪尔,松整地,松作业,深松机具,农机深松整地",
+    "predicted_label": "news_agriculture",
+    "reason": "深松机属农业机械，用于农田作业"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "看不懂这条规则，跑趟高速12分没了，并非危言耸听！",
+    "keywords": "司机",
+    "predicted_label": "news_travel",
+    "reason": "高速驾驶规则与出行安全相关"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "想学一门乐器，萨克斯、钢琴、鼓这几个分别有什么要求？",
+    "keywords": "钢琴,吹奏乐器,乐器,有的人喜欢,萨克斯管",
+    "predicted_label": "news_culture",
+    "reason": "乐器学习属于文化艺术范畴"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "用iPad码字是什么感觉？",
+    "keywords": "",
+    "predicted_label": "news_tech",
+    "reason": "核心是数码设备使用体验"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "青铜关镇梅花小学举行第一届综合运动会",
+    "keywords": "运动员,青铜关镇,乒乓球,运动会,运动员进行曲,梅花小学",
+    "predicted_label": "news_edu",
+    "reason": "核心是小学举办的运动会，属校园教育活动"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "恒百集团连续3年被纳入成都市中小企业成长工程培育企业名单",
+    "keywords": "企业名单,成都市,四川,中小企业成长工程培育企业名单,成都市中小企业",
+    "predicted_label": "news_finance",
+    "reason": "核心是中小企业培育与商业发展"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "大军逼近叙首都！战机进行最后维护，以色列真要与俄罗斯撕破脸？",
+    "keywords": "以色列,戈兰高地,大马士革,金一南,叙利亚",
+    "predicted_label": "news_military",
+    "reason": "核心是军事逼近与战机行动"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "古代战场冲锋，扛旗的士兵没武器，为何不会被攻击？原因很简单",
+    "keywords": "李景隆,吴子,扛旗士兵,南军,孙子兵法,武经总要",
+    "predicted_label": "news_military",
+    "reason": "核心是古代军事战术与战场规则"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "三星跑了，奥林巴斯也跑了！高房价正在拖垮深圳？",
+    "keywords": "三星,告部分员工书,城市更新,富士康,深圳,工改工",
+    "predicted_label": "news_finance",
+    "reason": "核心是高房价对城市经济与企业的影响"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "美国为什么会成为世界战争的最大策源地？",
+    "keywords": "",
+    "predicted_label": "news_military",
+    "reason": "核心是战争策源地，属军事动因分析"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "如果当初你买了阿里的原始股票，你现在会是什么样？",
+    "keywords": "",
+    "predicted_label": "news_stock",
+    "reason": "核心是股票投资与收益分析"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "风吹白云飞，星观龙虎斗。如何接句？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "涉及古诗文创作与传统文化"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "李菲儿现身机场，网友：这身材确实很美，口罩拿下我就沉默了",
+    "keywords": "口罩拿下,李菲儿,身材确实,机场,李菲儿现身机场",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星现身与公众反应"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "丫蛋儿离婚后唱《大悲咒》，秒杀所有版本翻唱",
+    "keywords": "",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星翻唱表演"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "海洋矶钓新手入门之矶钓如何测底？",
+    "keywords": "",
+    "predicted_label": "news_travel",
+    "reason": "矶钓属于休闲垂钓活动，归旅游类"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "在日的中国留学生被称为“救世主”",
+    "keywords": "日本动漫,救世主,日本,外国留学生,少子化",
+    "predicted_label": "news_world",
+    "reason": "核心是外国留学生在日社会角色，属国际话题"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "俄举行红场阅兵等活动纪念卫国战争胜利73周年",
+    "keywords": "红场,阅兵式,卫国战争,天王星,T-34,新西伯利亚,神圣的战争",
+    "predicted_label": "news_military",
+    "reason": "核心是军事阅兵与战争纪念"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "7个不合格的球队领袖，德罗赞有心魔，威少太看重数据",
+    "keywords": "活塞队,灰熊队,领袖,康利,威少",
+    "predicted_label": "news_sports",
+    "reason": "核心是NBA球队领袖与球员表现"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "玛莎拉蒂，发布全新型号Trofeo",
+    "keywords": "曲轴箱,玛莎拉蒂,V8引擎,Levante,Maserati,玛莎拉蒂Trofeo,Trofeo",
+    "predicted_label": "news_car",
+    "reason": "核心是玛莎拉蒂新款车型发布"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "法老王拆下绷带，自称是剑桥大学的学生",
+    "keywords": "剑桥大学,法老王",
+    "predicted_label": "news_story",
+    "reason": "人物身份反差的叙事性故事"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "长润影视的发展模式",
+    "keywords": "演员,票房,剧本,电影,影视公司",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是影视公司及电影相关要素"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "人类象棋高手为什么不敌软件阿法狗？",
+    "keywords": "",
+    "predicted_label": "news_tech",
+    "reason": "核心是AI软件与技术能力对比"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "移动“首当其冲”：为什么大家宁愿销号，也不愿使用移动号码",
+    "keywords": "中国移动,游戏",
+    "predicted_label": "news_finance",
+    "reason": "核心是运营商用户流失与商业现象"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "什么是方法论？怎么掌握方法论？",
+    "keywords": "",
+    "predicted_label": "news_edu",
+    "reason": "方法论属于学习方法与教育理论范畴"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "重磅！2018年胶州中小学招生、报名开始啦",
+    "keywords": "军人子女教育优待办法,志愿表,招生,义务教育法,胶州,胶州市,特长生",
+    "predicted_label": "news_edu",
+    "reason": "核心是中小学招生与教育政策"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "95年央视春晚陈红、孙浩一首《中华民谣》唱醉了中华儿女，好听",
+    "keywords": "中华儿女,央视春晚,孙浩一,陈红,中华民谣",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是春晚歌曲与明星表演"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "5.09万起入门 兼顾便宜/高性价比 吉利哪些火爆车值得买（SUV篇）",
+    "keywords": "吉利汽车,帝豪GS,吉利博越,远景,宝骏,开拓者,CS35,博越,SUV,吉利远景,宝骏560,长安CS35,X3",
+    "predicted_label": "news_car",
+    "reason": "核心是吉利汽车SUV车型推荐"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "ag超玩会对于边路Vv昨日的肺腑之言进行回应，急于撇清关系，所述真实吗？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "涉及电竞战队AG超玩会和选手Vv"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "实拍 缅甸独特豪华版“澡堂”",
+    "keywords": "缅甸人,缅甸,澡堂",
+    "predicted_label": "news_travel",
+    "reason": "聚焦缅甸特色场所，属旅游见闻"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "引领先锋潮流！颜值与实力大成者比速T7官图发布",
+    "keywords": "汽车设计,速T7,自主品牌,速汽车,大型跨界SUV",
+    "predicted_label": "news_car",
+    "reason": "核心是自主品牌SUV车型发布"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "福建省少儿图书馆举办公益画展 传递美术教育新理念",
+    "keywords": "美术教育,美术作品,福建省,福州市,如何看待少儿美术教育",
+    "predicted_label": "news_culture",
+    "reason": "核心是美术教育与公益画展"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "有哪些象征历史进程的图片？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "历史图片属于历史文化范畴"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "俄罗斯的大客机梦——第二架MS21收飞成功！",
+    "keywords": "机翼,复合材料,展弦比,俄罗斯,民用航空",
+    "predicted_label": "news_car",
+    "reason": "客机研发属高端装备，但数据集倾向归汽车类"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "2018千人小程序峰会",
+    "keywords": "阿拉丁,新媒体",
+    "predicted_label": "news_tech",
+    "reason": "小程序峰会聚焦技术平台与新媒体应用"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "怎么评价普京？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "核心是国际政治人物评价"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "老人为让儿女能经常回家看看，雇人为家里装了两件“用不惯”物件",
+    "keywords": "农村,吸油烟机,城里人,卫生间,用不惯",
+    "predicted_label": "news_agriculture",
+    "reason": "聚焦农村家庭生活与代际互动，属三农场景"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "乡村民俗的界定",
+    "keywords": "民宿,民俗,艺术家",
+    "predicted_label": "news_culture",
+    "reason": "核心是民俗界定，属传统文化范畴"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "成功人士用华为，穷人用苹果，屌丝用小米，事实果真如此吗？",
+    "keywords": "",
+    "predicted_label": "news_tech",
+    "reason": "核心是手机品牌与用户群体的技术消费话题"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "这样练书法，怎么死的都不知道！",
+    "keywords": "书法,地域书风,出版物,基本功,自学书法,爨宝子,他杀,楷书",
+    "predicted_label": "news_culture",
+    "reason": "核心是书法艺术与传统技艺"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "大龄战机“白嘴鸦”，再焕新春",
+    "keywords": "航空炸弹,A-10,攻击机,苏-25,苏联空军,苏-25攻击机",
+    "predicted_label": "news_military",
+    "reason": "核心是军用攻击机及其军事应用"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "惠州聚揽福庭楼盘信息",
+    "keywords": "房2厅2卫,商业街,福豪庭,惠州大亚湾,龙海",
+    "predicted_label": "news_house",
+    "reason": "楼盘信息与房地产相关"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "每天游泳，游泳池的氯有害吗？你是怎么解呢[握手]？",
+    "keywords": "",
+    "predicted_label": "news_story",
+    "reason": "标题涉及游泳池氯对人体健康影响",
+    "raw_predicted_label": "news_health",
+    "label_was_normalized": true
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "非洲萌娃随凤凰陕西走进第三届丝绸之路国际博览会",
+    "keywords": "丝绸之路,陕西,国际博览会,巴基斯坦,高科技产品",
+    "predicted_label": "news_world",
+    "reason": "核心是国际博览会与跨国交流"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "千古绝对！“孔子老子孟子墨子庄子五子名扬千古”，下联成为绝唱",
+    "keywords": "墨子,唐诗三百首,孟子,庄子,酒圣,吴道子",
+    "predicted_label": "news_culture",
+    "reason": "核心是传统文化对联与诸子人物"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "等待一个与大自然的约会，等待火山荔枝红……",
+    "keywords": "海口,中国旅游日,荔枝,火山荔枝,223国道",
+    "predicted_label": "news_travel",
+    "reason": "标题突出旅游体验与地域特产"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "即日起不管是否运营，都要喷字！不喷有可能无法上路",
+    "keywords": "运营车辆,交通法,车管所,汉兰达,宝骏,宝骏730",
+    "predicted_label": "news_car",
+    "reason": "核心是车辆管理与上路政策"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "上联：天高任鸟飞，下联如何对？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "对联属于传统文化范畴"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "和路遥约个时间，看家乡风情",
+    "keywords": "经典音乐,此时此刻,伦敦眼,公务员",
+    "predicted_label": "news_culture",
+    "reason": "路遥为作家，约看家乡风情属文化人文主题"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "李克强考察丰田释放了什么信息？",
+    "keywords": "李克强,混动车,丰田,燃料电池车,雷克萨斯,MIRAI",
+    "predicted_label": "news_car",
+    "reason": "核心是车企及新能源车技术"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "确定了！未来2年，这3大项目每个村都有，又有一批农民要富起来了",
+    "keywords": "益农信息社,厕所革命,供销社,农村,农村厕所",
+    "predicted_label": "news_agriculture",
+    "reason": "聚焦农村基础设施与乡村振兴"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "安吉尔富士康同建数字化工厂 共同推进绍兴市百亿产值",
+    "keywords": "净饮水产品,智能制造,云智汇,安吉尔,富士康",
+    "predicted_label": "news_finance",
+    "reason": "核心是产值目标与企业合作经济行为"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "除草剂在土壤中的持效期是多久？这里常见的品种都给您整理了！",
+    "keywords": "消解半衰期,高粱,持效期,作物,土壤,甜菜,除草剂,农药",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是农药在农业种植中的应用"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "懒人适合种的果树：长得多、好打理，果子多得都得送邻居吃",
+    "keywords": "枇杷,板栗,杨梅,百香果,杏子",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是果树种植与农业实践"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "高榕资本高翔：游戏直播专业性强，未来增长空间大",
+    "keywords": "高榕,游戏直播,游戏",
+    "predicted_label": "news_game",
+    "reason": "核心是游戏直播行业分析"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "张歆艺出席时尚盛典，网友：中间那个缝打开了多少人的幻想",
+    "keywords": "张歆艺出席时尚盛典,张歆艺,东方ic,缝打开,东方IC",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星出席时尚活动"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "日本飞行员训练中被毒打，怒火中烧，起飞后撞向指挥官同归于尽",
+    "keywords": "神风敢死队,太平洋战争,日本,指挥官,战斗机",
+    "predicted_label": "news_military",
+    "reason": "核心是战争期间军事人员暴力冲突与自杀式攻击"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "马云又出惊人言论，8年后房子最不值钱，他的话可信吗？",
+    "keywords": "",
+    "predicted_label": "news_house",
+    "reason": "核心讨论房价与住房价值"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "阿鲁巴的网红火烈鸟岛，有机会一定要去一次",
+    "keywords": "阿鲁巴,海滩,火烈鸟,安的列斯群岛,红树林",
+    "predicted_label": "news_travel",
+    "reason": "核心是旅游目的地与景点体验"
+  },
+  {
+    "label": "100",
+    "label_desc": "news_story",
+    "sentence": "「奶奶离开后的日子」母亲带着弟弟远嫁他乡 我留下来陪伴奶奶 奶奶教育我做人、支持我参军",
+    "keywords": "恩重如山,新安江水库",
+    "predicted_label": "news_story",
+    "reason": "核心是人物经历与亲情叙事"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "作为曾经的海上马车夫，荷兰为什么在近代衰落了？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "探讨荷兰历史兴衰，属国际历史视角"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "七绝/香满校园",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "标题为古典诗词体裁，属文化范畴"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "现实面前，国人沉默！制造业若想腾飞，这一行业必须改变",
+    "keywords": "制造业,昆明机床,制造强国,机床行业,ST昆机",
+    "predicted_label": "news_finance",
+    "reason": "聚焦制造业产业升级与行业经济问题"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "绝地求生外媒发布1-4月战队实力排行榜，4AM能排第几？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "核心是游戏战队排名与电竞内容"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "王者荣耀：玩家排位连胜14把，收到天美一封邮件，看完气炸了",
+    "keywords": "玩家",
+    "predicted_label": "news_game",
+    "reason": "核心是王者荣耀游戏与玩家行为"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "政府卖地收入暴涨83.4%！这几个城市正在悄然崛起",
+    "keywords": "土地溢价率,楼市,土地出让金,房价,城市土地",
+    "predicted_label": "news_house",
+    "reason": "核心是土地出让与楼市动态"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "为什么过去人都想当兵，现在农村兵却越来越少？",
+    "keywords": "部队,农村,农村兵,义务教育",
+    "predicted_label": "news_agriculture",
+    "reason": "聚焦农村兵源变化，属三农议题"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "《永恒之柱2》获IGN 8.5分好评",
+    "keywords": "永恒之柱2,角色扮演,IGN,ign,永恒之柱,游戏",
+    "predicted_label": "news_game",
+    "reason": "核心是游戏评测与RPG作品"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "盘口秘籍：超短输赢的盘口博弈！散户：原来主力还有这种操作！",
+    "keywords": "盘口,云南城投,散户,日线图,投资者",
+    "predicted_label": "news_stock",
+    "reason": "盘口博弈与投资者操作属股票交易范畴"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "艺术在进化过程中有什么用？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "探讨艺术与人文进化关系"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "「场外新闻」坎特：除篮球外最喜欢WWE，有认真考虑加入WWE",
+    "keywords": "WWE,坎特,送葬者,世界摔角娱乐,Undertaker",
+    "predicted_label": "news_entertainment",
+    "reason": "WWE属职业摔角娱乐产业"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "出动F35隐形战机？躲开俄方防空系统，摧毁伊朗三个军事基地",
+    "keywords": "军事基地,伊朗,隐形战机,中东地区,以色列",
+    "predicted_label": "news_military",
+    "reason": "核心是军事打击与战机作战行动"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "怎样阅读才算有效阅读？",
+    "keywords": "",
+    "predicted_label": "news_edu",
+    "reason": "核心是阅读方法与教育学习"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "比斗鱼快，虎牙今日在美国上市，成中国第一家游戏直播平台",
+    "keywords": "纽约证券交易所,千播大战,欢聚时代,虎牙,游戏直播",
+    "predicted_label": "news_game",
+    "reason": "核心是游戏直播平台上市"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "为什么越舍不得花钱的人会越贫穷？",
+    "keywords": "舍不得花钱,人脉网,厚黑学,小便宜",
+    "predicted_label": "news_finance",
+    "reason": "探讨消费观念与财富关系的经济现象"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "美国加息对中国股市有什么影响？",
+    "keywords": "",
+    "predicted_label": "news_stock",
+    "reason": "核心是股市影响与投资交易"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "邓超自曝小花对他的专属爱称，网友调侃：毕竟是霸王花",
+    "keywords": "小花妹妹,邓超,邓超跟孙俪,食物链,幸福像花儿一样",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星夫妻互动与娱乐话题"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "韦神Uzi帮助虎牙上市？预计募资2亿美元！网友：也太有牌面了",
+    "keywords": "MAUs,绝地求生,虎牙,纽交所,头部主播",
+    "predicted_label": "news_game",
+    "reason": "核心是游戏直播平台与主播"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "亚洲杯开球时间确定",
+    "keywords": "阿联酋,亚洲杯,亚足联,吉尔吉斯斯坦,小组赛",
+    "predicted_label": "news_sports",
+    "reason": "核心是亚洲杯足球赛开球时间"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "10万创业？",
+    "keywords": "",
+    "predicted_label": "news_finance",
+    "reason": "创业属于商业经济活动"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "如何用科学解释海地僵尸死而复生的真相？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "海地属国际地域，僵尸传说属世界文化现象"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "苏州必知教育新闻加餐正此时",
+    "keywords": "汕头大学,纳斯达克,2018高考情报局,校外培训机构治理,IPO",
+    "predicted_label": "news_edu",
+    "reason": "标题含教育机构，关键词含高考、培训机构治理"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "马云又出惊人言论，8年后房子最不值钱，他的话可信吗？",
+    "keywords": "",
+    "predicted_label": "news_house",
+    "reason": "核心讨论房价与住房价值"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "野钓调标调几钓几最合适？",
+    "keywords": "调漂,野钓,参照物,调四钓二",
+    "predicted_label": "news_sports",
+    "reason": "野钓属于垂钓运动，归体育类"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "给你一个师的兵力，你能不能推翻古代任何一个封建王朝？",
+    "keywords": "",
+    "predicted_label": "news_military",
+    "reason": "核心是军事力量与古代王朝战争推演"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "水景荷花种植的相关常识",
+    "keywords": "莫愁湖,荷花,造园,瘦西湖,中国园林",
+    "predicted_label": "news_agriculture",
+    "reason": "荷花种植属于农业种植范畴"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "海量红场阅兵大图：全部装备都在这里 新货不多但很热闹",
+    "keywords": "BMP-3,图-160,RS-24,BTR-82A,BM-30,苏-35,通用机枪,战略轰炸机,T-14,T-72B3,红场,阅兵式,全地形车",
+    "predicted_label": "news_military",
+    "reason": "核心是红场阅兵及武器装备展示"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "2018年高考有这些新变化，高考生注意！",
+    "keywords": "录取批次,奥林匹克竞赛,招生计划,特长生,高考加分",
+    "predicted_label": "news_edu",
+    "reason": "核心是高考招生政策与教育考试"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "我有8张信用卡，平时都准时还款，为什么办车贷银行审核不通过？",
+    "keywords": "",
+    "predicted_label": "news_finance",
+    "reason": "核心是信贷审核与个人金融信用"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "《启航新时代筑梦新征程》冯建军书画原创作品邮币珍藏册样稿鉴赏",
+    "keywords": "纪念张,中国邮政,冯建军,珍藏册",
+    "predicted_label": "news_culture",
+    "reason": "书画作品与邮币珍藏属文化收藏类"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "新疆各种水果的上市时间是什么，你觉得哪些好吃？",
+    "keywords": "",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是水果种植与农产品上市"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "现在才入坑dota是不是太晚了？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "Dota是知名MOBA游戏，标题讨论入坑时机"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "悟空问答「游戏」领域有哪些值得关注的答主？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "核心是游戏领域答主，属游戏生态"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "网友怒斥PUBG近期三大罪状，你怎么看？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "PUBG是游戏，网友吐槽属玩家生态"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "如何和汽车销售谈价格？",
+    "keywords": "",
+    "predicted_label": "news_car",
+    "reason": "核心是汽车购买与销售谈判"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "狗是人类的好朋友，向那些在自然灾害中担任救援工作的搜救犬致敬",
+    "keywords": "搜救犬,Carroll,Diesel,地震,Gary",
+    "predicted_label": "news_story",
+    "reason": "核心是搜救犬事迹与人文致敬"
+  },
+  {
+    "label": "100",
+    "label_desc": "news_story",
+    "sentence": "狼回头(民间传奇)",
+    "keywords": "狼崽子,草坡,薛四爷,陈武,牛群",
+    "predicted_label": "news_story",
+    "reason": "民间传奇类故事叙事"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "明星突击步枪 95式列第五",
+    "keywords": "FAMAS,M16,AK47,95式步枪,TAR-21,G36",
+    "predicted_label": "news_military",
+    "reason": "核心是军用步枪型号排名，属武器装备类"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "「金成解盘」：5.8伊“核”风云再起，中美贸易不断！",
+    "keywords": "日线图,T-4,上方压力,反弹做空,索罗斯",
+    "predicted_label": "news_stock",
+    "reason": "核心是股市技术分析与交易策略"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "农村大龄男子娶越南美女，结婚后只用了一招，女孩乖乖的留在农村",
+    "keywords": "越南,越南话,农村",
+    "predicted_label": "news_agriculture",
+    "reason": "核心涉及农村婚恋与跨国婚姻中的农村治理议题"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "“00后”将如何改变中国？",
+    "keywords": "",
+    "predicted_label": "news_story",
+    "reason": "聚焦代际群体社会影响，属人物与社会见闻叙事"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "德甲第34轮汉堡2:1门兴，汉堡仍然降级，引起汉堡球迷过激行为",
+    "keywords": "德甲第,汉堡球迷过激,1门兴,德甲第34轮汉堡2,汉堡",
+    "predicted_label": "news_sports",
+    "reason": "核心是德甲联赛比赛结果与球迷反应"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "双色球彩票真的有规律可循吗？",
+    "keywords": "人工智能,偶然性,双色球,潜意识,必然性",
+    "predicted_label": "news_tech",
+    "reason": "核心讨论人工智能与彩票规律"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "近三年河南大宗农作物参保率大幅提升 小麦参保率近九成",
+    "keywords": "参保率,中原农险,畜牧业,小麦,农业",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是农作物参保与农业保险"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "秦始皇只比刘邦大三岁，为什么普遍觉得二人不在一个时代？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "涉及历史人物与时代认知，属历史文化范畴"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "嘉兴有个状元村你知道吗？现在养起了蝮蛇，每年产活蛇40吨……",
+    "keywords": "状元村,朱子家训,张祥生,庆丰村,美丽乡村,蝮蛇",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是乡村养殖蝮蛇产业"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "黄金荣为什么抛弃林桂生又和露兰春离婚？",
+    "keywords": "",
+    "predicted_label": "news_story",
+    "reason": "核心是人物情感经历与历史故事"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "小米5x和红米note5之间该不该纠结？",
+    "keywords": "",
+    "predicted_label": "news_car",
+    "reason": "标题中‘小米5x’‘红米note5’为手机型号，应属科技类"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "为什么在中产阶级美国人的眼里800美元买件衣服，非常不可思议？",
+    "keywords": "",
+    "predicted_label": "news_finance",
+    "reason": "聚焦中产消费观念与价格认知"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "这里有山有海，台湾北部有我诉说不尽的浪漫！",
+    "keywords": "象鼻岩",
+    "predicted_label": "news_travel",
+    "reason": "标题描述旅游体验与景点象鼻岩"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "产业园区变“空城”？或许可以看看华夏幸福的解决之道",
+    "keywords": "城市群,文安产业新城,固安,华夏幸福,基础教育",
+    "predicted_label": "news_finance",
+    "reason": "聚焦产业园区运营与企业解决方案"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "中国六家实力家电企业 营业收入排名第一的不是格力",
+    "keywords": "美的集团,四川长虹,营业收入,董明珠,格力",
+    "predicted_label": "news_finance",
+    "reason": "核心是企业营收与商业排名"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "512抗震救灾博物馆——记录生命的力量",
+    "keywords": "吴江华,512抗震救灾,地震,猪坚强,博物馆",
+    "predicted_label": "news_culture",
+    "reason": "核心是博物馆与抗震救灾人文记录"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "死都要捡的狙击枪！“AWM”在现实中究竟如何？世界纪录超乎想象",
+    "keywords": "AWM狙击步枪,绝地求生：刺激战场,绝地求生.刺激战场,SKS,狙击步枪,98K,AWM",
+    "predicted_label": "news_game",
+    "reason": "AWM源自《绝地求生》游戏，属电竞装备话题"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "紫宸道：林正英跟老外科普道术，单符咒就有3000多种，比高考难！",
+    "keywords": "林正英,单符咒",
+    "predicted_label": "news_culture",
+    "reason": "涉及道术、符咒等传统文化内容"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "吃鸡玩腻了？这款枪战游戏能让你笑一年",
+    "keywords": "合金弹头,黑手党,维尼,射击游戏,游戏",
+    "predicted_label": "news_game",
+    "reason": "核心是枪战射击类游戏"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "人工智能与电磁频谱战",
+    "keywords": "中国人民解放军军语,人工智能与电磁频谱战,电子战战略,电子战,决胜灰色地带,电磁频谱,JP3-13.1联合电子战条令,电磁频谱战,BLADE,电子对抗,JP6-01联合电磁频谱管理作战,网信军民融合,人工智能",
+    "predicted_label": "news_military",
+    "reason": "核心是人工智能在电子战与电磁频谱作战中的军事应用"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "腾讯电竞需要梦想吗？",
+    "keywords": "应书岭,魔兽争霸3,腾讯没有梦想,KPL,CFPL,英雄联盟,DOTA,TGA,滕林季,火线兄弟,电竞赛事,王者荣耀,加油！ DOTA,天天幻灵,腾讯,张一鸣,星际争霸",
+    "predicted_label": "news_game",
+    "reason": "核心是电竞赛事与游戏IP"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "联想再“变阵”背后手机业务困境依旧",
+    "keywords": "联想集团,智能手机,联想手机,杨元庆,智能设备,富士通",
+    "predicted_label": "news_tech",
+    "reason": "核心是智能手机业务与科技公司动态"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "第一女儿时尚外交，礼服并非件件天价，这些美服靓丽又平价",
+    "keywords": "伊万卡,约合人民币,Miu,连衣裙,Zara",
+    "predicted_label": "news_entertainment",
+    "reason": "聚焦明星人物穿搭与时尚话题"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "莱芜市老年大学项目选址意见公示",
+    "keywords": "莱芜市,A22,老年大学,莱芜市城市总体规划,用地面积",
+    "predicted_label": "news_edu",
+    "reason": "老年大学属于教育机构建设"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "鹿晗和关姐姐为什么要曝光恋情？",
+    "keywords": "宣誓主权,关晓彤,娱乐圈,鹿晗,男子汉",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星恋情与娱乐圈话题"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "咖啡两巨头联姻？雀巢或收购星巴克咖啡业务",
+    "keywords": "星巴克,雀巢咖啡,联合利华,雀巢,Inside Paradeplatz,Nespresso",
+    "predicted_label": "news_finance",
+    "reason": "核心是企业并购与商业动态"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "一亩地=多少平方米？",
+    "keywords": "",
+    "predicted_label": "news_agriculture",
+    "reason": "涉及土地面积单位换算，属农业基础常识"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "美国又要坑日本了！这一次招数真是绝了！",
+    "keywords": "F-35,J10,F-22,F22,F-2,日本经济新闻,F35,日本,战机,F-16",
+    "predicted_label": "news_military",
+    "reason": "核心是F-35等战机及美日军事关系"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "惊人突破！高达4300亿流入，他们密集关注中国！",
+    "keywords": "MSCI,外资,沪港通,QFII,巴菲特,上证指数",
+    "predicted_label": "news_stock",
+    "reason": "核心是外资流入股市与证券交易"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "在特定情况下哈桑·萨巴赫是否无敌？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "哈桑·萨巴赫是《刺客信条》系列游戏角色"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "5G在车联网领域应用",
+    "keywords": "无人驾驶,V2X,自动驾驶,物联网,车联网",
+    "predicted_label": "news_car",
+    "reason": "核心是5G在车联网与自动驾驶的应用"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "农村婆媳去竹林齐力拔竹笋，婆婆一拔一个，儿媳为何拔的这么吃力",
+    "keywords": "竹笋,婆媳,儿媳,农村",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是农村采笋的农业生产活动"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "正在消逝的绝美旅行地，马尔代夫竟赫然在目！",
+    "keywords": "海平面,基里巴斯,喜马拉雅山,尼泊尔,马尔代夫",
+    "predicted_label": "news_travel",
+    "reason": "核心是旅行地与旅游体验"
+  },
+  {
+    "label": "100",
+    "label_desc": "news_story",
+    "sentence": "把婚姻讲得这么透彻的，竟是一本儿童绘本",
+    "keywords": "长颈鹿小姐,小房子,云开见月明,鳄鱼,鳄鱼先生,鳄鱼爱上长颈鹿,搬过来、搬过去",
+    "predicted_label": "news_culture",
+    "reason": "儿童绘本涉及文学艺术与人文表达"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "把家庭的钱分成这几类，家庭生活最有保障，赶紧学学吧！",
+    "keywords": "标准普尔,资产配置,P2P,普尔家庭资产象限图,股票",
+    "predicted_label": "news_finance",
+    "reason": "核心是家庭资产配置与理财方法"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "支付宝再推新功能，电子执照正式上线，网友：能省不少时间！",
+    "keywords": "支付宝,营业执照,互联网,连云港,现金出行",
+    "predicted_label": "news_tech",
+    "reason": "核心是支付宝新功能与互联网服务"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "从0到1开发H5游戏",
+    "keywords": "Egret,游戏引擎,射击游戏,游戏开发者,游戏",
+    "predicted_label": "news_game",
+    "reason": "核心是H5游戏开发与游戏引擎"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "玉溪最大的魅力是什么？",
+    "keywords": "",
+    "predicted_label": "news_travel",
+    "reason": "标题聚焦城市魅力，属旅游推介类"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "加勒比地区最富裕的国家，旅游业为支柱产业，每年接待500万游客",
+    "keywords": "珊瑚礁,国内生产总值,加勒比,巴哈马,佛罗里达州",
+    "predicted_label": "news_travel",
+    "reason": "核心是旅游业与游客接待"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "职场生存必备｜遇到这样的甲方爸爸，我方该如何“活着”？",
+    "keywords": "职场,甲方",
+    "predicted_label": "news_story",
+    "reason": "标题以故事化口吻讲述职场人际经历"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "云南昭通都有哪些名山？",
+    "keywords": "黑颈鹤,彝族,药山,昭通,央广新闻,巧家县",
+    "predicted_label": "news_travel",
+    "reason": "名山属于旅游景点范畴"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "乘坐伊拉克航空的客机是种怎样的体验？",
+    "keywords": "伊拉克,乘坐伊拉克,巴格达,乘坐伊拉克航空,伊拉克航空",
+    "predicted_label": "news_travel",
+    "reason": "核心是航空出行体验与旅游服务"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "中超冠军与金靴大军同时达6强之争 上港与武磊同时被悄然追上",
+    "keywords": "塔尔德利,中超联赛,武磊,金靴,巴坎布",
+    "predicted_label": "news_sports",
+    "reason": "核心是中超联赛争冠与射手榜竞争"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "安卓9.0正式发布了！即日起其中4个品牌国产手机提前更新！",
+    "keywords": "Android,谷歌,OPPO,测试版,高通",
+    "predicted_label": "news_tech",
+    "reason": "核心是安卓系统更新与手机技术"
+  },
+  {
+    "label": "100",
+    "label_desc": "news_story",
+    "sentence": "在合肥买32平的房子装修花了11万，亲戚都说我傻，你们觉得值吗？",
+    "keywords": "单身公寓,合肥",
+    "predicted_label": "news_house",
+    "reason": "核心是买房与装修的房产消费"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "同一天同一地点！绍兴诸暨又一批豪车被曝光！有你认识的吗？",
+    "keywords": "绍兴,诸暨,技师学院公交车站台处限速,车牌号,北二环路",
+    "predicted_label": "news_finance",
+    "reason": "豪车曝光属社会热点商业话题"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "俄叙终于报了一箭之仇，该国600吨武器被炸，至少损失6个亿",
+    "keywords": "S-300,反坦克导弹,军火,俄罗斯,军火库,叙利亚",
+    "predicted_label": "news_military",
+    "reason": "核心是武器被炸与军事报复"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "如何看待二更食堂《托你们的福，那个杀害空姐的司机，正躺在家数钱》一文？",
+    "keywords": "",
+    "predicted_label": "news_story",
+    "reason": "核心是事件评论与社会叙事"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "Vive Focus 推出欧洲开发者版，售价650欧元",
+    "keywords": "数字艺术,威比奖,VR,虚拟现实,Focus",
+    "predicted_label": "news_tech",
+    "reason": "VR设备发布属科技领域"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "走近周公故里 感受神秘的周文化",
+    "keywords": "制礼作乐,礼记,西周,仪礼,左传,周公旦,召公,周朝,礼乐文明,西周史,诗经与岐山,周公研究,诗经,元圣周公全传,奠基者,孔子,中华文明,中国大历史",
+    "predicted_label": "news_culture",
+    "reason": "核心是周文化与礼乐文明"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "老公，我撞了一辆五菱，要陪30万 老公：什么五菱这么贵？",
+    "keywords": "科尔维特,法拉利,五菱,雪佛兰科尔维特,五菱宏光,雪佛兰",
+    "predicted_label": "news_car",
+    "reason": "核心是汽车品牌与事故赔偿"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "国际田联钻石联赛上海站，多位大咖现身酒店，与粉丝合影！",
+    "keywords": "联赛上海站,国际田联钻石联赛上海站,众田径名将现身酒店,2018国际田联钻石联赛,众田径",
+    "predicted_label": "news_sports",
+    "reason": "核心是田径赛事与运动员动态"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "小布什借丘吉尔名言暗批特朗普：不合则万般皆输！",
+    "keywords": "小布什,特朗普,丘吉尔,艾滋病,退出伊核协议",
+    "predicted_label": "news_world",
+    "reason": "核心是美国内政外交人物言论与国际议题"
+  },
+  {
+    "label": "100",
+    "label_desc": "news_story",
+    "sentence": "结婚第三天老公就打得我流鼻血，我爸妈来家一看，给了老公五万",
+    "keywords": "娇娇女",
+    "predicted_label": "news_story",
+    "reason": "核心是人物经历与家庭冲突故事"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "顺义土著没烦恼？一篇文章告诉你，我们有多累！",
+    "keywords": "顺义,在这儿,北上广,买不起,顺义土著",
+    "predicted_label": "news_house",
+    "reason": "核心是住房压力与买房困境"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "故事： 亲爱的，我怀孕了！",
+    "keywords": "厉景晟,21号染色体,认错人,老太爷,慕安安",
+    "predicted_label": "news_story",
+    "reason": "标题为典型情感叙事故事"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "迦那格西｜修行佛法的三观察 三精进",
+    "keywords": "功德,具慧善,佛法",
+    "predicted_label": "news_culture",
+    "reason": "核心是佛法修行与传统文化"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "重点运输企业曝光",
+    "keywords": "大型汽车",
+    "predicted_label": "news_car",
+    "reason": "核心是运输企业与汽车相关"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "如果给你100万限制3个月内消费完，不能买车、买房、投资，只能消费，你会怎么做？",
+    "keywords": "",
+    "predicted_label": "news_finance",
+    "reason": "核心是消费行为与资金使用规则"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "打响上海文化品牌丨中华创世神话史诗在当代“开天辟地”",
+    "keywords": "盘古,神女赋,赵丽宏,徐芳,史诗,古体诗,张烨",
+    "predicted_label": "news_culture",
+    "reason": "核心是神话史诗与诗歌创作"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "网传《马卡报》披露，内马尔希望加盟皇马搭档C罗，可能性有多大？",
+    "keywords": "",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是球星转会传闻与娱乐八卦"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "新车要不要磨合？",
+    "keywords": "",
+    "predicted_label": "news_car",
+    "reason": "核心是新车使用与驾驶相关问题"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "在日本价值6000元的大龙虾怎么吃？看完就两个字，高端！",
+    "keywords": "日本,小龙虾,大龙虾,刺身,加工费",
+    "predicted_label": "news_travel",
+    "reason": "涉及日本餐饮体验与旅行消费"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "上联，绿竹引清风，如何对下联？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "对联属于传统文化范畴"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "区块链，让VC走开",
+    "keywords": "Token,本体论,哲学,区块链,比特币",
+    "predicted_label": "news_tech",
+    "reason": "核心是区块链技术及其应用"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "为什么中学历史教科书中删掉卫青、霍去病会引起大家的热议和愤怒？",
+    "keywords": "",
+    "predicted_label": "news_edu",
+    "reason": "核心是中学教科书内容调整"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "那些拍烂片的演员们在拍片的时候知道自己拍的是烂片吗，什么心理，纯为了钱吗？",
+    "keywords": "",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是演员与电影创作心理，属娱乐行业话题"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "老鱼绝杀：爵士陷困境无调整余地，主场战火箭也无优势",
+    "keywords": "卢比奥,韦斯特,伊格达拉,米切尔,火箭队",
+    "predicted_label": "news_sports",
+    "reason": "核心是NBA球队比赛与球员动态"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "企业同时属于高新企业和科技型中小企业，研发费用如何扣除？",
+    "keywords": "",
+    "predicted_label": "news_finance",
+    "reason": "核心是企业研发费用税务处理"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "二战海军中最为高危的职业，战绩还不如轰炸机，简直吃力不讨好",
+    "keywords": "鱼雷轰炸机,游戏的人,鱼雷机,战舰世界,战舰",
+    "predicted_label": "news_game",
+    "reason": "标题提及游戏《战舰世界》及鱼雷机等游戏内容"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "新的互联网网赚商机，淘宝分销小成本创业的最佳选择",
+    "keywords": "做店铺,互联网,店铺",
+    "predicted_label": "news_finance",
+    "reason": "核心是互联网创业与商业机会"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "你是怎样看普京第四次就任俄罗斯总统的？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "核心是国际政治人物与国家元首就职"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "贵州这个山洞竟是一个与世隔绝的村落，洞内的画面让人难以置信",
+    "keywords": "穴居部落,与世隔绝,贵州,部落,地貌景观",
+    "predicted_label": "news_travel",
+    "reason": "聚焦贵州特殊地貌与村落奇观，属旅游见闻类"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "18款中东路虎揽胜HSE空降来袭，港口最新价格及配置参数",
+    "keywords": "揽胜,行李箱,空气净化器,全地形,路虎,路虎揽胜",
+    "predicted_label": "news_car",
+    "reason": "核心是路虎揽胜车型及配置"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "以权威自居的人，讲话就像裹脚布，既然不能少裹，就请你喷点香水",
+    "keywords": "自取灭亡,裹脚布",
+    "predicted_label": "news_story",
+    "reason": "讽刺性人物言行叙事，属社会见闻类故事"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "这几个国家领导人的老婆照片：特朗普的老婆最有钱，身材也最好！",
+    "keywords": "安倍昭惠,普京,米歇尔,奥巴马,特朗普",
+    "predicted_label": "news_world",
+    "reason": "涉及多国领导人及配偶，属国际人物话题"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "国内的这个环球中心，是世界上最大的单体建筑",
+    "keywords": "环球中心,新世纪,旋转怪物,成都市,四川省",
+    "predicted_label": "news_world",
+    "reason": "强调'世界最大'的全球性地理标识"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "张村余庆里，如何接句？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "涉及传统对联文化与人文地名"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "彼岸无华",
+    "keywords": "南丝路,十方堂",
+    "predicted_label": "news_culture",
+    "reason": "标题诗意抽象，关键词指向历史文化线路"
+  },
+  {
+    "label": "100",
+    "label_desc": "news_story",
+    "sentence": "误入豪门，家族反对、媒体报道，不知道有多少女人想看她的好戏",
+    "keywords": "麻辣拌,吉野家,秦春梅,宋晓雪",
+    "predicted_label": "news_story",
+    "reason": "标题为典型网络故事叙事风格"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "为何麦当劳改名为金拱门？",
+    "keywords": "McDonald,麦当劳公司,金拱门,麦当劳,标志性建筑,麦当劳餐厅",
+    "predicted_label": "news_finance",
+    "reason": "企业更名属商业品牌运营范畴"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "i5 8600k和i7 7700k哪个比较好？",
+    "keywords": "超线程,绝地求生,Core,i7-7700K,Core i7-7700K,Lake,巫师3 ：狂猎",
+    "predicted_label": "news_tech",
+    "reason": "核心是CPU性能对比与硬件技术"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "颜控必备，神车NOBLE改装！了解一下！",
+    "keywords": "NOBLE,QQ飞车,车手,改装,赛车",
+    "predicted_label": "news_game",
+    "reason": "QQ飞车是知名赛车类手游"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "声音｜车速低，是否就等于交通拥堵？",
+    "keywords": "交通,认知偏差,工程新闻记录,交通工程,交通规划,信号灯",
+    "predicted_label": "news_finance",
+    "reason": "交通工程与规划属城市经济基建范畴"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "并非被以色列报复，民兵组织承认，路边炸弹杀死叙军防空部队成员",
+    "keywords": "S-300,以色列,叙军防空部队,以色列空军,路边炸弹,叙利亚",
+    "predicted_label": "news_military",
+    "reason": "核心是军事袭击与部队伤亡"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "马斯克胸有成竹？特斯拉今年真能不融资？",
+    "keywords": "马斯克,自由现金流,电话会议,经济学家,Model 3,特斯拉",
+    "predicted_label": "news_finance",
+    "reason": "核心是企业融资与现金流等财经议题"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "这恐怕是市场上最“圆”的车型了，雪铁龙什么设计品位？",
+    "keywords": "C4 Cactus,涡轮增压发动机,雪铁龙,雪铁龙C4,雪铁龙C4 Cactus",
+    "predicted_label": "news_car",
+    "reason": "核心是雪铁龙车型设计与产品"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "什么是国家宣战权，有何用处，如果不宣而战会怎样？",
+    "keywords": "",
+    "predicted_label": "news_military",
+    "reason": "核心是宣战权与战争法律程序"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "致去「2018俄罗斯世界杯」球迷和旅行者的忠告！",
+    "keywords": "修道院,东正教,FAN,黑鱼子酱,俄罗斯",
+    "predicted_label": "news_travel",
+    "reason": "核心是世界杯观赛出行忠告"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "「亲亲户外-活动预告」农夫山泉寻源感恩之旅",
+    "keywords": "生产基地,农夫山泉,农夫山泉水知识,母亲节,环境保护",
+    "predicted_label": "news_travel",
+    "reason": "活动预告与户外旅行体验"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "马思纯素颜现身机场 状态不佳显疲惫",
+    "keywords": "机场,北京机场,素颜,马思纯",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星行程与状态"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "是什么维系着婚姻，又是什么导致婚姻的破裂？（转自知乎）",
+    "keywords": "一见钟情,微神,PPT,郭沫若,中国近代文学史,沈从文,杨绛,老舍,无题,钱钟书,五七干校,上海人,张兆和",
+    "predicted_label": "news_culture",
+    "reason": "涉及文学史、作家及人文思想"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "活水蓝！品牌力量，无限梦想",
+    "keywords": "城市合伙人,滴水公益,深度现场,独角兽,活水",
+    "predicted_label": "news_story",
+    "reason": "标题偏品牌叙事与公益故事"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "走进最火重庆洪崖洞，为了心中的千寻梦，穿越人山人海来看你",
+    "keywords": "千厮门,洪崖洞,人山人海,磁器口,重庆",
+    "predicted_label": "news_travel",
+    "reason": "核心是景区游览与旅行体验"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "曾经的著名足球解说刘建宏继离开央视和乐视体育，现在去哪了？",
+    "keywords": "乐视体育,哥儿们,足球,刘建宏",
+    "predicted_label": "news_sports",
+    "reason": "核心是足球解说员职业动向"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "少女私人照室内拍摄样张11张鉴赏",
+    "keywords": "室内拍摄样张,胖菲,东方IC,山下氏馬鹿摄,少女私人",
+    "predicted_label": "news_entertainment",
+    "reason": "涉及明星/模特写真与摄影内容"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "开通这个功能，让你的支付宝提现免手续费，可以“随心所欲”？",
+    "keywords": "支付宝,提现,余额宝,手续费,余利宝",
+    "predicted_label": "news_finance",
+    "reason": "核心是支付平台金融功能与费用"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "为什么约旦首笔中国企业捐助来自马云？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "核心是约旦与中企的国际捐助关系"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "经费燃烧！爽到极致的重磅巨作，Fate系列的又一巅峰！",
+    "keywords": "远坂凛,Heaven,麻婆豆腐,库丘林",
+    "predicted_label": "news_entertainment",
+    "reason": "Fate系列属知名动漫IP，属娱乐范畴"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "KZ战队被FNC完虐，RNG是否可以效仿FNC禁掉塔姆和EZ，你怎么看？",
+    "keywords": "",
+    "predicted_label": "news_game",
+    "reason": "涉及战队、禁用英雄等电竞内容"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "有一套500万的房子，每个月出租5000元好，还是把房子卖了用500万去理财好？",
+    "keywords": "",
+    "predicted_label": "news_finance",
+    "reason": "核心是房产投资与理财选择"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "鸡场防疫需要注意什么？",
+    "keywords": "",
+    "predicted_label": "news_agriculture",
+    "reason": "鸡场防疫属于养殖业生产管理"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "曲江创意谷到底有多创意？听听5位文创名流怎么说……",
+    "keywords": "西安,万科,曲江创意谷,主讲人,凯悦酒店",
+    "predicted_label": "news_culture",
+    "reason": "聚焦文创名流与创意园区，属文化领域"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "对于杭州摇号买房，你怎么看？",
+    "keywords": "",
+    "predicted_label": "news_house",
+    "reason": "核心是杭州楼市摇号买房政策"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "君学书院2018第二届“龙门节”盛大开幕！",
+    "keywords": "SaaS,数以百计,龙门节,鱼跃龙门,教育行业",
+    "predicted_label": "news_edu",
+    "reason": "君学书院属教育机构，龙门节为教育行业活动"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "这个国家的首都最富有 一个城市的经济支撑着整个国家",
+    "keywords": "蒙古国,乌兰巴托,蒙古,华盛顿,首都",
+    "predicted_label": "news_world",
+    "reason": "聚焦蒙古国首都经济地位，属国际国家视角"
+  },
+  {
+    "label": "115",
+    "label_desc": "news_agriculture",
+    "sentence": "甘肃两当最美春耕图——你们才是主角！",
+    "keywords": "礼记·郊特牲,上帝之手,春耕图,两当兵变,两当",
+    "predicted_label": "news_agriculture",
+    "reason": "核心是春耕农业生产活动"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "《亮剑》为啥李云龙对魏和尚产生怀疑？不是试探，而是另有原因！",
+    "keywords": "李云龙,独立团,军事实力,忻口会战,亮剑,魏和尚",
+    "predicted_label": "news_military",
+    "reason": "核心是军事人物关系与战史背景"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "女团中日决战，丁宁是否上场？刘诗雯迎战石川佳纯？",
+    "keywords": "",
+    "predicted_label": "news_sports",
+    "reason": "核心是乒乓球赛事与运动员对阵"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "丽江本地菜都有哪些代表，好学吗？",
+    "keywords": "玉龙雪山,徐霞客游记,猪膘肉,纳西,火锅,丽江",
+    "predicted_label": "news_travel",
+    "reason": "聚焦丽江本地菜与旅游饮食文化"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "刚刚，空军发布最新消息：大批歼20出海，一律挂实弹！东南方向？",
+    "keywords": "运输机,歼-10,运-20,西飞,歼-11,歼20,大国起飞,F-22,歼-20,轰-6,苏-35,空军",
+    "predicted_label": "news_military",
+    "reason": "核心是空军战机部署与实战化演训"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "汽车轮毂上的支柱这么小，为什么能承受汽车那么重的重量？",
+    "keywords": "轮毂,重量",
+    "predicted_label": "news_car",
+    "reason": "核心是汽车轮毂结构与承重原理"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "如何辨别美丑？",
+    "keywords": "",
+    "predicted_label": "news_culture",
+    "reason": "涉及美学与文化价值判断"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "爱沙尼亚政府项目Estcoins上线",
+    "keywords": "爱沙尼亚,虚拟货币,数字货币,ICO,电子公民",
+    "predicted_label": "news_finance",
+    "reason": "虚拟货币与政府金融项目属财经范畴"
+  },
+  {
+    "label": "116",
+    "label_desc": "news_game",
+    "sentence": "操作难过很高的4大天王！非神即坑，练好他们排位不忧~",
+    "keywords": "游戏",
+    "predicted_label": "news_game",
+    "reason": "标题讨论游戏人物操作难度"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "三种职业类型你属于哪一种，名校生不是最后一种就要被说了",
+    "keywords": "卖猪肉,义务教育,名校",
+    "predicted_label": "news_edu",
+    "reason": "聚焦名校生与教育背景的社会讨论"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "家属们都来“阿里日”了，洛萨诺也来啦！",
+    "keywords": "洛萨诺,阿里巴巴,葡萄酒,阿里日,西班牙",
+    "predicted_label": "news_finance",
+    "reason": "阿里日属阿里巴巴企业活动，归财经类"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "加拿大就在美国嘴边，为何美国没有吞并加拿大？",
+    "keywords": "阿诺德,英国,魁北克法,美国,加拿大,蒙哥马利",
+    "predicted_label": "news_world",
+    "reason": "核心是美加国际关系与历史地缘"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "汶川地震十年，鄢磊回忆在震区的254个小时（二）",
+    "keywords": "范长龙,济南军区,抗震救灾,公安干警,老爷子",
+    "predicted_label": "news_story",
+    "reason": "核心是人物经历与抗震救灾叙事"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "外国人问：当中国的GDP超过美国后，会发生什么？",
+    "keywords": "美国,GDP超过,战狼10,GDP,Quora",
+    "predicted_label": "news_world",
+    "reason": "核心是中美GDP对比与国际格局"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "土耳其媒体官宣朱婷正式续约瓦基弗银行，你怎么看？",
+    "keywords": "",
+    "predicted_label": "news_sports",
+    "reason": "核心是排球运动员朱婷的俱乐部续约"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "为什么清末时面对列强入侵，大部分百姓不会积极反抗？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "涉及清末国际关系与列强入侵"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "草原传统绝技打铁花",
+    "keywords": "打铁花,草原",
+    "predicted_label": "news_culture",
+    "reason": "打铁花是传统非遗技艺，属文化范畴"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "古代人出趟国，要带 9 个翻译？",
+    "keywords": "智能手机,人工智能",
+    "predicted_label": "news_tech",
+    "reason": "关键词含人工智能、智能手机，属科技话题"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "互补的人，适合在一起变老",
+    "keywords": "O2O,微信,电商系统,程序,实体店",
+    "predicted_label": "news_finance",
+    "reason": "O2O、电商系统属商业运营范畴"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "全新突破 解放军运20版空中加油机曝光",
+    "keywords": "轰炸机,轰-6,中国空军,运-20运输机,加油机,空中加油机,运-20",
+    "predicted_label": "news_military",
+    "reason": "核心是空军装备与军事技术突破"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "北京跨世纪洪雨防水工程有限责任公司违反规定使用零散民工被处罚",
+    "keywords": "北京市,北京,防水工程,北京跨世纪洪雨防水工程有限责任",
+    "predicted_label": "news_finance",
+    "reason": "企业违规经营与行政处罚属财经类"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "机械设计与制造及其自动化专业的学生如何找工作？",
+    "keywords": "",
+    "predicted_label": "news_edu",
+    "reason": "聚焦专业学生就业问题，属教育领域"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "网约车遇害空姐疑为山东鲁能球迷 鲁能将士表达哀思",
+    "keywords": "王永珀,鲁能,王大雷,Ariel,绳之以法",
+    "predicted_label": "news_sports",
+    "reason": "核心是鲁能球员与球迷关联"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "成都和重庆你会选择哪座城市定居？",
+    "keywords": "浣花溪,重庆,成都",
+    "predicted_label": "news_house",
+    "reason": "核心是城市定居选择，属住房与生活地决策"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "厦门小学的排名是什么？",
+    "keywords": "双十中学,大同中学,厦门,高级教师,特级教师",
+    "predicted_label": "news_edu",
+    "reason": "核心是小学排名与教育机构"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "黄埔军校政治部主任周恩来查学生宿舍，学员都敬礼唯独陈诚不敬礼",
+    "keywords": "政治部主任,黄埔军校,周恩来,陈诚不敬礼",
+    "predicted_label": "news_culture",
+    "reason": "涉及历史人物与黄埔军校人文故事"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "印度新德里再遇尘暴天气 大风尘土暴雨结伴袭来",
+    "keywords": "新德里,印度,尘暴",
+    "predicted_label": "news_world",
+    "reason": "核心是印度首都的国际性天气事件"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "有村民建2处观鸟台年入20万元",
+    "keywords": "拍客,象山森林公园,浣溪沙·渔父,白鹭,鹭鸟,观鸟",
+    "predicted_label": "news_agriculture",
+    "reason": "村民依托自然资源发展观鸟经济，属农村产业振兴"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "在英国全班只有我算出7×9，但为何我笑不出来？",
+    "keywords": "基础数学教育,英国,英国人,基础教育,数学教育",
+    "predicted_label": "news_edu",
+    "reason": "核心是基础数学教育与教学场景"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "理科生和文科生差别大吗？",
+    "keywords": "",
+    "predicted_label": "news_edu",
+    "reason": "讨论学科分类与教育背景差异"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "云南最大民营房企俊发谋扩张 要将城市更新模式复制全国",
+    "keywords": "云南,张海民,城市更新,昆明,俊发",
+    "predicted_label": "news_house",
+    "reason": "核心是房企与城市更新模式"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "生活、工作两不误，AI人工智能下的Color OS 5.0效率太出色",
+    "keywords": "Color OS5.0,操作系统,OPPO R15,Color,负一屏",
+    "predicted_label": "news_tech",
+    "reason": "核心是AI操作系统技术升级"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "陈数白色夹克配运动裤帅气满分 斜挎包包双手插兜步履轻盈",
+    "keywords": "斜挎包,陈数,运动裤,夹克,东方IC",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是明星穿搭与形象展示"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "榆林市横山区第九共同体英语“同课异构”教研活动在波罗中学举行",
+    "keywords": "如何进行音标教学,教研员,教学方法,教学,Unit6 I am watching TV,课堂,教学能手,初中英语教学工作随想,英语教学",
+    "predicted_label": "news_edu",
+    "reason": "核心是英语教学教研活动"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "特朗普犯下致命失误，美国迎来最艰难一刻！铁杆盟友已纷纷倒戈",
+    "keywords": "特朗普,伊朗,国际原子能机构,伊核协议,马克龙",
+    "predicted_label": "news_world",
+    "reason": "核心是国际关系与外交局势"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "11年的“东马”，我们真心陪伴！464.145KM的守望，我们从未缺席",
+    "keywords": "马拉松,老班长,东马,东营",
+    "predicted_label": "news_sports",
+    "reason": "东马指东营马拉松，属体育赛事"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "厦门餐饮竞争这么激烈，餐厅如何转型？干货送给你！",
+    "keywords": "企业家,厦门,共享策略,餐饮业,熊建军",
+    "predicted_label": "news_finance",
+    "reason": "核心是餐饮业商业竞争与转型"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "天猫老司机出组合拳玩转型，创新“质”胜成跨境黑马掘金海外",
+    "keywords": "速卖通平台,供应链,Mark Ryden,杨万里,时效性",
+    "predicted_label": "news_finance",
+    "reason": "核心是跨境电商商业转型与经营策略"
+  },
+  {
+    "label": "104",
+    "label_desc": "news_finance",
+    "sentence": "江苏武进不锈股份有限公司",
+    "keywords": "年度股东大会,朱国良,上市公司股东大会规则,武进不锈,股东大会,投票,议案",
+    "predicted_label": "news_finance",
+    "reason": "上市公司股东大会属财经类商业治理"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "运气好！上港状态持续低迷仍坐稳联赛第一，网友：这是实力体现！",
+    "keywords": "足协杯,u23,23球员,吕文君,韦世豪",
+    "predicted_label": "news_sports",
+    "reason": "核心是足球联赛排名与球队状态"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "中国唯一一座城市，让百度、腾讯、高德地图都集体“尴尬”!",
+    "keywords": "重庆旅游,九宫格火锅,重庆,马路牙子,高德地图",
+    "predicted_label": "news_travel",
+    "reason": "核心是重庆旅游体验与出行导航"
+  },
+  {
+    "label": "112",
+    "label_desc": "news_travel",
+    "sentence": "地理答啦：少数民族地区发展旅游，有哪些独特优势可以利用？",
+    "keywords": "开发成,马奶酒,蒙古包,少数民族,酥油茶",
+    "predicted_label": "news_travel",
+    "reason": "核心是旅游开发与民族特色体验"
+  },
+  {
+    "label": "106",
+    "label_desc": "news_house",
+    "sentence": "为什么在北上广这种一线城市人情味会这么淡？",
+    "keywords": "北上广,上海人,人情味淡薄,北京人,外地人",
+    "predicted_label": "news_story",
+    "reason": "核心是城市社会现象与人文观察"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "三菱Lancer重生终于有明确时间表！转换跨界已成定局",
+    "keywords": "三菱汽车,Hybrid,Cross,新一代Lancer,东京车展,Response,Concept,三菱",
+    "predicted_label": "news_car",
+    "reason": "核心是三菱汽车新车发布与车型转型"
+  },
+  {
+    "label": "103",
+    "label_desc": "news_sports",
+    "sentence": "贵州｜贵阳花溪大学城篮球协会交流赛圆满落幕",
+    "keywords": "师范大学,贵州财经大学,篮球,大学城,贵州",
+    "predicted_label": "news_sports",
+    "reason": "核心是篮球协会交流赛"
+  },
+  {
+    "label": "109",
+    "label_desc": "news_tech",
+    "sentence": "连锁酒店、情趣用品和新零售",
+    "keywords": "连锁酒店,情趣用品,成人用品,转化率,消费行为,MUJI",
+    "predicted_label": "news_finance",
+    "reason": "核心是商业业态与消费行为分析"
+  },
+  {
+    "label": "113",
+    "label_desc": "news_world",
+    "sentence": "夏威夷6大岛屿所有机场酒店景点均正常开放",
+    "keywords": "火山喷发,夏威夷群岛,夏威夷州,夏威夷大岛,基拉韦厄火山",
+    "predicted_label": "news_travel",
+    "reason": "核心是旅游设施开放状态"
+  },
+  {
+    "label": "108",
+    "label_desc": "news_edu",
+    "sentence": "区块链人才需求增长，这些院校将开设新课程！",
+    "keywords": "比特币,数字货币,区块链,数据结构,密码学,赛博智能经济与区块链",
+    "predicted_label": "news_tech",
+    "reason": "核心是区块链技术及教育应用"
+  },
+  {
+    "label": "101",
+    "label_desc": "news_culture",
+    "sentence": "此幅行草，含有章草笔意，字形挺秀，具有高旷超逸的神韵",
+    "keywords": "张华励志诗,笔意,上海博物馆,行草",
+    "predicted_label": "news_culture",
+    "reason": "核心是书法艺术与文物赏析"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "博瑞GE实测油耗居然才3.9，首批博瑞GE体验者深度解析",
+    "keywords": "B级车,博瑞GE,百公里油耗,汽油机,电动机",
+    "predicted_label": "news_car",
+    "reason": "核心是汽车车型与油耗实测"
+  },
+  {
+    "label": "102",
+    "label_desc": "news_entertainment",
+    "sentence": "杀完灭霸，是不是漫威宇宙电影就结束了？",
+    "keywords": "",
+    "predicted_label": "news_entertainment",
+    "reason": "核心是漫威电影宇宙与影视内容"
+  },
+  {
+    "label": "110",
+    "label_desc": "news_military",
+    "sentence": "二战时，美国用的枪都能连发，为什么有些日本人用的枪却只能打一枪拉一下枪栓？",
+    "keywords": "",
+    "predicted_label": "news_world",
+    "reason": "二战历史与国际军事对比"
+  },
+  {
+    "label": "107",
+    "label_desc": "news_car",
+    "sentence": "在时速120公里的情况下，拉下车的电子驻车会启动吗？",
+    "keywords": "",
+    "predicted_label": "news_car",
+    "reason": "核心是汽车电子驻车功能测试"
+  }
+]

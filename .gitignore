@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+
+# Large or intermediate outputs
+data/predictions*.json
+
+# Optional: keep only lightweight sample data in repo
+# data/tnews/dev.jsonl
+
